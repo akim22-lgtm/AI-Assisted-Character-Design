@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#090b0a">
-  <meta name="description" content="The Arcane Archive: an interactive fantasy character card collection and AI-assisted design case study by Anastasiya Kim.">
+  <meta name="description" content="The Arcane Archive — an interactive fantasy character card collection and AI-assisted design case study.">
   <title>The Arcane Archive | AI-Assisted Character Card Design</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,8 +15,7 @@
 <body>
   <a class="skip-link" href="#collection">Skip to collection</a>
 
-  <!-- INTRO. Optional files: images/intro-loop.mp4 and images/intro-poster.jpg.
-       If you do not add them, the CSS background is used. -->
+  <!-- INTRO: add images/intro-loop.mp4 and images/intro-poster.jpg when ready -->
   <section class="intro" id="intro" aria-label="The Arcane Archive introduction">
     <video class="intro-video" id="introVideo" autoplay muted loop playsinline poster="images/intro-poster.jpg">
       <source src="images/intro-loop.mp4" type="video/mp4">
@@ -24,7 +23,7 @@
     <div class="intro-shade"></div>
     <div class="intro-table-light"></div>
     <div class="intro-content">
-      <p class="eyebrow">DESN 374 · A CASE STUDY BY ANASTASIYA KIM</p>
+      <p class="eyebrow">A DESN 374 PROJECT</p>
       <div class="intro-ornament" aria-hidden="true">✧</div>
       <h1>The Arcane<br><span>Archive</span></h1>
       <p class="intro-subtitle">An Interactive Fantasy Character Collection</p>
@@ -38,50 +37,43 @@
 
   <div class="site-shell" id="siteShell" aria-hidden="true">
     <header class="topbar">
-      <a class="brand" href="#collection" aria-label="The Arcane Archive, back to the collection">
-        <span class="brand-mark" aria-hidden="true">✧</span>
+      <a class="brand" href="#collection" aria-label="The Arcane Archive home">
+        <span class="brand-mark">✧</span>
         <span>THE ARCANE ARCHIVE</span>
       </a>
       <nav class="main-nav" aria-label="Main navigation">
-        <a href="#collection">Collection</a>
-        <a href="#about">Inquiry</a>
-        <a href="#research">Research</a>
-        <a href="#process">Process</a>
-        <a href="#outcome">Outcome</a>
+        <a href="#collection">The Collection</a>
+        <a href="#about">The Inquiry</a>
+        <a href="#process">Behind the Cards</a>
         <a href="#reflection">Reflection</a>
-        <a href="#credits">Credits</a>
       </nav>
-      <span class="nav-mark" aria-hidden="true">✦</span>
+      <button class="sound-note" type="button" aria-label="Decorative archive mark" tabindex="-1">✦</button>
     </header>
 
     <main>
-      <!-- ============ COLLECTION ============ -->
       <section class="hero" id="collection">
-        <div class="hero-kicker" aria-hidden="true"><span></span> THE COLLECTION <span></span></div>
+        <div class="hero-kicker"><span></span> THE COLLECTION <span></span></div>
         <h2>Choose a card.<br><em>Reveal the unknown.</em></h2>
-        <p class="hero-copy">Five original fantasy characters for a board-game-style card collection, explored through AI-assisted design and human creative direction.</p>
-        <div class="hero-instruction"><span class="instruction-symbol" aria-hidden="true">✧</span> Select a card to turn it over. Select it again to read its story.</div>
+        <p class="hero-copy">Five original fantasy characters, explored through AI-assisted design and human creative direction.</p>
+        <div class="hero-instruction"><span class="instruction-symbol">✧</span> Select a card to turn it over</div>
 
         <div class="card-grid" id="cardGrid" aria-label="Character card collection">
-          <!-- Cards are built by script.js from the "characters" list. -->
+          <!-- Cards are populated by script.js. Replace image paths there when your final artwork is ready. -->
         </div>
-        <noscript><p class="noscript-note">The interactive cards need JavaScript. Character artwork and details are described in the Outcome section below.</p></noscript>
         <p class="collection-note">A DIGITAL CHARACTER CARD COLLECTION · DESN 374</p>
       </section>
 
-      <!-- ============ INQUIRY ============ -->
-      <section class="content-section" id="about">
-        <div class="section-heading reveal">
+      <section class="intro-section content-section" id="about">
+        <div class="section-heading">
           <p class="eyebrow">01 / THE INQUIRY</p>
           <h2>Where imagination<br><em>meets the machine.</em></h2>
         </div>
-
-        <div class="inquiry-layout reveal">
-          <div class="ornament-panel"><span aria-hidden="true">✧</span><small>THE QUESTION</small></div>
+        <div class="inquiry-layout">
+          <div class="ornament-panel"><span>✧</span><small>THE QUESTION</small></div>
           <div class="inquiry-text">
-            <h3>Research question</h3>
-            <p class="research-question">How can AI help me create unique and visually consistent characters for a fantasy board game while maintaining my own creative style?</p>
-            <p>This project explores how AI tools can support the creation of original fantasy characters for digital board game cards. It looks at appearance, silhouettes, color palettes, facial expressions, and visual consistency, and at how human creative decisions turn AI-generated results into a coherent collection.</p>
+            <h3>Research Question</h3>
+            <p class="research-question">How can AI help me create unique and visually consistent characters for a digital character card collection while maintaining my own creative style?</p>
+            <p>This project investigates how AI tools can support the development of original fantasy characters. I explore character identity, visual style, references, prompting, and the decisions needed to bring generated ideas into a cohesive collection.</p>
             <div class="inquiry-facts">
               <div><span>FORMAT</span><strong>Digital character cards</strong></div>
               <div><span>COLLECTION</span><strong>5 original characters</strong></div>
@@ -89,323 +81,74 @@
             </div>
           </div>
         </div>
-
-        <div class="info-grid reveal">
-          <article class="info-card">
-            <h3>Why it matters</h3>
-            <p>Creating several characters in one visual style is hard. AI can help a designer explore ideas and variations quickly, but human direction is what keeps the characters original and consistent.</p>
-          </article>
-          <article class="info-card">
-            <h3>Audience and context</h3>
-            <p>Designers exploring AI-assisted character design, especially those creating visual assets for fantasy board games, who want AI to support their process without replacing their own artistic direction.</p>
-          </article>
-          <article class="info-card">
-            <h3>What I needed to learn</h3>
-            <ul>
-              <li>How AI generates and develops character silhouettes.</li>
-              <li>How to keep color palettes and style consistent.</li>
-              <li>How prompts and visual references change the results.</li>
-              <li>How human editing improves AI-generated designs.</li>
-            </ul>
-          </article>
-          <article class="info-card">
-            <h3>Intended outcome</h3>
-            <ul>
-              <li>A collection of fantasy character cards.</li>
-              <li>A consistent visual style: ornate frames, gold details, individual illustrations.</li>
-              <li>A documented comparison of AI-assisted experiments.</li>
-            </ul>
-          </article>
-        </div>
       </section>
 
-      <!-- ============ RESEARCH ============ -->
-      <section class="content-section alt-section" id="research">
-        <div class="section-heading reveal">
-          <p class="eyebrow">02 / RESEARCH</p>
-          <h2>What I searched for,<br><em>found, and verified.</em></h2>
-          <p class="section-lead">Each source below is followed by what I took from it, how I checked it, and how it changed my work.</p>
+      <section class="content-section process-section" id="process">
+        <div class="section-heading">
+          <p class="eyebrow">02 / THE MAKING</p>
+          <h2>Behind the <em>cards.</em></h2>
+          <p class="section-lead">The archive also documents the design investigation: experiments, comparisons, choices, and revisions.</p>
         </div>
-
-        <!-- TODO for each source: replace # with the real URL, then fill in the three lines.
-             Delete any source you did not actually use. -->
-        <div class="source-list">
-          <article class="source-card reveal">
-            <h3><a href="#" target="_blank" rel="noopener">AAAI: Designing Characters with AI</a></h3>
-            <p class="source-type">Research paper · AI-assisted character creation</p>
-            <dl>
-              <dt>What I took from it</dt><dd><span class="todo">[1–2 sentences]</span></dd>
-              <dt>How I verified or questioned it</dt><dd><span class="todo">[1–2 sentences]</span></dd>
-              <dt>How it changed my work</dt><dd><span class="todo">[1–2 sentences]</span></dd>
-            </dl>
-          </article>
-
-          <article class="source-card reveal">
-            <h3><a href="#" target="_blank" rel="noopener">Journal of Creativity: task-oriented generative AI and creative work</a></h3>
-            <p class="source-type">Journal article · AI and creative work</p>
-            <dl>
-              <dt>What I took from it</dt><dd><span class="todo">[1–2 sentences]</span></dd>
-              <dt>How I verified or questioned it</dt><dd><span class="todo">[1–2 sentences]</span></dd>
-              <dt>How it changed my work</dt><dd><span class="todo">[1–2 sentences]</span></dd>
-            </dl>
-          </article>
-
-          <article class="source-card reveal">
-            <h3><a href="#" target="_blank" rel="noopener">Autodesk: Paratrouper</a></h3>
-            <p class="source-type">Case study · creative AI visual workflow</p>
-            <dl>
-              <dt>What I took from it</dt><dd><span class="todo">[1–2 sentences]</span></dd>
-              <dt>How I verified or questioned it</dt><dd><span class="todo">[1–2 sentences]</span></dd>
-              <dt>How it changed my work</dt><dd><span class="todo">[1–2 sentences]</span></dd>
-            </dl>
-          </article>
-
-          <article class="source-card reveal">
-            <h3><a href="#" target="_blank" rel="noopener">Apollo Technical: character consistency</a></h3>
-            <p class="source-type">Practical guide · clear descriptions and visual references</p>
-            <dl>
-              <dt>What I took from it</dt><dd><span class="todo">[1–2 sentences]</span></dd>
-              <dt>How I verified or questioned it</dt><dd><span class="todo">[1–2 sentences, for example: I tested its advice in my own prompts]</span></dd>
-              <dt>How it changed my work</dt><dd><span class="todo">[1–2 sentences]</span></dd>
-            </dl>
-          </article>
-
-          <article class="source-card reveal">
-            <h3><a href="#" target="_blank" rel="noopener">getimg.ai: board game character AI resources</a></h3>
-            <p class="source-type">Tool resource · practical examples</p>
-            <dl>
-              <dt>What I took from it</dt><dd><span class="todo">[1–2 sentences]</span></dd>
-              <dt>How I verified or questioned it</dt><dd><span class="todo">[1–2 sentences]</span></dd>
-              <dt>How it changed my work</dt><dd><span class="todo">[1–2 sentences]</span></dd>
-            </dl>
-          </article>
-
-          <article class="source-card reveal">
-            <h3><a href="#" target="_blank" rel="noopener">Little Feats</a></h3>
-            <p class="source-type">Resource shared during peer research</p>
-            <dl>
-              <dt>What I took from it</dt><dd><span class="todo">[name the real title/author and what it is]</span></dd>
-              <dt>How I verified or questioned it</dt><dd><span class="todo">[1–2 sentences]</span></dd>
-              <dt>How it changed my work</dt><dd><span class="todo">[1–2 sentences]</span></dd>
-            </dl>
-          </article>
-        </div>
-
-        <div class="callout reveal">
-          <span class="callout-star" aria-hidden="true">✧</span>
-          <div>
-            <h3>How my thinking changed</h3>
-            <p><span class="todo">[3–4 sentences. Before the research I believed ___. After reading and testing I understood ___. This changed my work by ___.]</span></p>
-          </div>
-        </div>
-      </section>
-
-      <!-- ============ PROCESS ============ -->
-      <section class="content-section" id="process">
-        <div class="section-heading reveal">
-          <p class="eyebrow">03 / THE MAKING</p>
-          <h2>Experiments, pivots,<br><em>and decisions.</em></h2>
-          <p class="section-lead">How the work actually happened: the workflow, the prompts, what failed, and what I changed.</p>
-        </div>
-
-        <h3 class="sub-heading reveal">The workflow</h3>
-        <div class="process-grid reveal">
+        <div class="process-grid">
           <article class="process-card">
             <span class="process-number">I</span>
             <h3>Character concepts</h3>
-            <p>I developed original character ideas around recognizable silhouettes, appearances, expressions, and individual identities.</p>
+            <p>Original character ideas were developed around recognizable silhouettes, appearances, expressions, and individual identities.</p>
           </article>
           <article class="process-card">
             <span class="process-number">II</span>
             <h3>Prompt experiments</h3>
-            <p>I tested prompts and visual references to see how the AI interpreted character details and illustration direction.</p>
+            <p>Prompts and visual references were tested to explore how AI interpreted character details and illustration direction.</p>
           </article>
           <article class="process-card">
             <span class="process-number">III</span>
             <h3>Style exploration</h3>
-            <p>I compared three directions: Genshin-inspired special artwork, Korean fantasy manhwa, and Chinese fantasy donghua.</p>
+            <p>Three visual directions were explored: Genshin-inspired special artwork, Korean fantasy manhwa, and Chinese fantasy donghua.</p>
           </article>
           <article class="process-card">
             <span class="process-number">IV</span>
             <h3>Human decisions</h3>
-            <p>I reviewed, selected, rejected, and refined results to protect each character's identity and build a coherent collection.</p>
+            <p>Generated results were reviewed, selected, rejected, and refined to preserve character identity and create a coherent collection.</p>
           </article>
         </div>
-
-        <h3 class="sub-heading reveal">Style comparison</h3>
-        <p class="sub-lead reveal"><span class="todo">[2–3 sentences: which of the three styles I chose, and why the others did not fit the cards.]</span></p>
-        <div class="style-grid reveal">
-          <figure class="evidence">
-            <img class="evidence-img" src="images/style-genshin.jpg" alt="Genshin-inspired special artwork style test">
-            <figcaption><strong>Genshin-inspired</strong><span class="todo">[what worked / what did not]</span></figcaption>
-          </figure>
-          <figure class="evidence">
-            <img class="evidence-img" src="images/style-manhwa.jpg" alt="Korean fantasy manhwa style test">
-            <figcaption><strong>Korean fantasy manhwa</strong><span class="todo">[what worked / what did not]</span></figcaption>
-          </figure>
-          <figure class="evidence">
-            <img class="evidence-img" src="images/style-donghua.jpg" alt="Chinese fantasy donghua style test">
-            <figcaption><strong>Chinese fantasy donghua</strong><span class="todo">[what worked / what did not]</span></figcaption>
-          </figure>
-        </div>
-
-        <h3 class="sub-heading reveal">Prompt log</h3>
-        <p class="sub-lead reveal">Prompt categories: character appearance · consistent illustration style · silhouettes, poses, expressions · color palettes and decorative elements · adapting illustrations to the card format.</p>
-
-        <!-- TODO: paste 2-3 REAL prompts from Milanote. Copy the whole <article> block to add more. -->
-        <div class="log-list">
-          <article class="log-entry reveal">
-            <header><span class="log-tag">PROMPT 01</span><span class="log-char">Moss Guardian</span></header>
-            <div class="log-cols">
-              <div><h4>Prompt I used</h4><p class="prompt-text"><span class="todo">[paste the exact prompt]</span></p></div>
-              <div><h4>What the AI gave me</h4><p><span class="todo">[describe the result, add an image if you have one]</span></p></div>
-              <div><h4>What I changed and why</h4><p><span class="todo">[your revision and the reason]</span></p></div>
-            </div>
-          </article>
-
-          <article class="log-entry reveal">
-            <header><span class="log-tag">PROMPT 02</span><span class="log-char">Fern Sprite</span></header>
-            <div class="log-cols">
-              <div><h4>Prompt I used</h4><p class="prompt-text"><span class="todo">[paste the exact prompt]</span></p></div>
-              <div><h4>What the AI gave me</h4><p><span class="todo">[describe the result]</span></p></div>
-              <div><h4>What I changed and why</h4><p><span class="todo">[your revision and the reason]</span></p></div>
-            </div>
-          </article>
-
-          <article class="log-entry reveal">
-            <header><span class="log-tag">PROMPT 03</span><span class="log-char">Hollow-Eyed Wanderer</span></header>
-            <div class="log-cols">
-              <div><h4>Prompt I used</h4><p class="prompt-text"><span class="todo">[paste the exact prompt]</span></p></div>
-              <div><h4>What the AI gave me</h4><p><span class="todo">[describe the result]</span></p></div>
-              <div><h4>What I changed and why</h4><p><span class="todo">[your revision and the reason]</span></p></div>
-            </div>
-          </article>
-        </div>
-
-        <h3 class="sub-heading reveal">What did not work</h3>
-        <div class="callout reveal">
-          <span class="callout-star" aria-hidden="true">✧</span>
-          <div>
-            <p><span class="todo">[2–3 real failures: what I tried, what went wrong (inconsistent faces, wrong palette, extra fingers, style drift...), and how I fixed it or why I dropped it. Add an image of the failed result if you have one.]</span></p>
-          </div>
-        </div>
-
-        <h3 class="sub-heading reveal">Feedback and revisions</h3>
-        <div class="callout reveal">
-          <span class="callout-star" aria-hidden="true">✧</span>
-          <div>
-            <p><span class="todo">[Who gave feedback (progress conference, classmates), what they said, and what I changed because of it.]</span></p>
-          </div>
-        </div>
-
-        <h3 class="sub-heading reveal">What I would do differently</h3>
-        <p class="sub-lead reveal"><span class="todo">[2–3 sentences.]</span></p>
-      </section>
-
-      <!-- ============ OUTCOME ============ -->
-      <section class="content-section alt-section" id="outcome">
-        <div class="section-heading reveal">
-          <p class="eyebrow">04 / THE OUTCOME</p>
-          <h2>The finished <em>collection.</em></h2>
-          <p class="section-lead">The collection is the interactive set of five cards at the top of this page. Each card opens a profile with the character and the decisions behind it.</p>
-        </div>
-
-        <div class="info-grid reveal">
-          <article class="info-card">
-            <h3>What it accomplishes</h3>
-            <p><span class="todo">[2–3 sentences: what the finished cards do and what is strongest about them.]</span></p>
-          </article>
-          <article class="info-card">
-            <h3>How AI shaped it</h3>
-            <p><span class="todo">[Honest account: what the AI produced, what I selected, what I rejected, what I remade by hand.]</span></p>
-          </article>
-          <article class="info-card">
-            <h3>What works / what I tested</h3>
-            <p><span class="todo">[What you checked: consistency across the five cards, readability at card size, etc.]</span></p>
-          </article>
-          <article class="info-card">
-            <h3>Limitations</h3>
-            <p><span class="todo">[What is not finished or not consistent, and what I would improve next.]</span></p>
-          </article>
+        <div class="evidence-note">
+          <span class="evidence-star">✧</span>
+          <p><strong>Research and process evidence</strong><br>Detailed prompts, source links, generated comparisons, unsuccessful attempts, and revision examples will be presented in the supporting Milanote board and selected here as project evidence.</p>
         </div>
       </section>
 
-      <!-- ============ REFLECTION ============ -->
-      <section class="content-section" id="reflection">
-        <div class="section-heading reveal">
-          <p class="eyebrow">05 / LOOKING BACK</p>
+      <section class="content-section reflection-section" id="reflection">
+        <div class="section-heading">
+          <p class="eyebrow">03 / LOOKING BACK</p>
           <h2>What the process <em>revealed.</em></h2>
         </div>
-        <div class="reflection-grid">
-          <article class="reflection-card reveal">
-            <h3>The click moment</h3>
-            <p><span class="todo">[The moment I understood something important. What happened, what did I realize?]</span></p>
-          </article>
-          <article class="reflection-card reveal">
-            <h3>Then and now</h3>
-            <p><span class="todo">[At the start I thought ___ about AI and design. Now I think ___.]</span></p>
-          </article>
-          <article class="reflection-card reveal">
-            <h3>Growth and challenge</h3>
-            <p><span class="todo">[What got better in my skills, and what was hardest.]</span></p>
-          </article>
-          <article class="reflection-card reveal">
-            <h3>Next steps</h3>
-            <p><span class="todo">[What I would investigate or improve next.]</span></p>
-          </article>
-        </div>
-      </section>
-
-      <!-- ============ CREDITS & LINKS ============ -->
-      <section class="content-section alt-section" id="credits">
-        <div class="section-heading reveal">
-          <p class="eyebrow">06 / CREDITS &amp; LINKS</p>
-          <h2>Tools, assets, <em>and links.</em></h2>
-        </div>
-        <div class="info-grid reveal">
-          <article class="info-card">
-            <h3>AI tools used</h3>
-            <p><span class="todo">[Name each tool and what it contributed. Then one line on what was my own work.]</span></p>
-          </article>
-          <article class="info-card">
-            <h3>Outside assets</h3>
-            <ul>
-              <li>Fonts: Cinzel and Cormorant Garamond, via Google Fonts.</li>
-              <li><span class="todo">[Intro video: source or "my own"]</span></li>
-              <li><span class="todo">[Any other outside images or references]</span></li>
-            </ul>
-          </article>
-          <article class="info-card">
-            <h3>Project links</h3>
-            <ul>
-              <li><a href="https://github.com/akim22-lgtm/github-starter-tutorial" target="_blank" rel="noopener">GitHub repository</a></li>
-              <li><a href="#" target="_blank" rel="noopener">Milanote board (research and process)</a> <span class="todo">[add link]</span></li>
-            </ul>
-          </article>
+        <div class="reflection-panel">
+          <p class="reflection-placeholder">This reflection will describe what changed from the beginning of the project to the final collection: what I learned about prompting, visual consistency, AI limitations, and my own role as the designer.</p>
+          <p class="edit-reminder">Replace this paragraph with your final personal reflection before submission.</p>
         </div>
       </section>
     </main>
 
     <footer class="site-footer">
-      <span class="footer-star" aria-hidden="true">✧</span>
+      <span class="footer-star">✧</span>
       <p>THE ARCANE ARCHIVE</p>
-      <small>AI-ASSISTED CHARACTER CARD DESIGN · ANASTASIYA KIM · DESN 374 · FALL 2026</small>
+      <small>AI-ASSISTED CHARACTER CARD DESIGN · DESN 374 · FALL 2026</small>
     </footer>
   </div>
 
-  <!-- Character profile -->
+  <!-- Character details modal -->
   <div class="profile-overlay" id="profileOverlay" aria-hidden="true">
     <div class="profile-dialog" role="dialog" aria-modal="true" aria-labelledby="profileName">
       <button class="profile-close" id="profileClose" type="button" aria-label="Close character profile">×</button>
-      <div class="profile-art-wrap" id="profileArtWrap">
+      <div class="profile-art-wrap">
         <img id="profileImage" src="" alt="">
       </div>
       <div class="profile-copy">
         <p class="eyebrow" id="profileRole">ARCHIVE ENTRY</p>
         <h2 id="profileName">Character name</h2>
-        <div class="profile-divider" aria-hidden="true">✧</div>
-        <p id="profileDescription"></p>
-        <dl class="profile-facts" id="profileFacts"></dl>
+        <div class="profile-divider">✧</div>
+        <p id="profileDescription">Character description will appear here.</p>
+        <p class="profile-hint">Character story and additional details can be added here.</p>
         <button class="text-button" id="profileBack" type="button">← Return to the collection</button>
       </div>
     </div>
