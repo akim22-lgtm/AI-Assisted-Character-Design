@@ -108,8 +108,6 @@ a { color: inherit; }
 .card-back .back-label {
   display: none;
 }
-.back-corner.top { top: 10%; left: 50%; transform: translateX(-50%); }
-.back-corner.bottom { bottom: 10%; left: 50%; transform: translateX(-50%); }
 
 .card-front { transform: rotateY(180deg); background: #11140f; }
 .card-front img { width: 100%; height: 100%; display: block; object-fit: contain; background: #11140f; }
