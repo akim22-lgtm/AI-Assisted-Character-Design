@@ -60,7 +60,7 @@ function createCard(character, index) {
   const back = document.createElement("span");
   back.className = "card-face card-back";
   back.setAttribute("aria-hidden", "true");
-  back.innerHTML = '<span class="back-corner top">✧</span><span class="back-corner bottom">✧</span><span class="back-label">THE ARCANE ARCHIVE</span>';
+  back.innerHTML = "";
 
   const front = document.createElement("span");
   front.className = "card-face card-front";
