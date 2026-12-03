@@ -59,20 +59,37 @@ function renderCharacters() {
 function openProfile(index) {
   const character = characters[index];
   if (!character) return;
+
   lastFocusedElement = document.activeElement;
+
   $("#profileRole").textContent = character.role;
   $("#profileName").textContent = character.name;
   $("#profileDescription").textContent = character.description;
   $("#profileStory").textContent = character.story;
+
   const img = $("#profileImage");
-  img.src = character.image;
+  const artWrap = img.parentElement;
+
+  // Убираем старую заглушку, если она появилась раньше.
+  const oldFallback = artWrap.querySelector(".missing-art");
+  if (oldFallback) oldFallback.remove();
+
+  // Возвращаем изображение, если оно было скрыто из-за ошибки.
+  img.style.display = "block";
   img.alt = character.alt;
+
   img.onerror = () => {
+    img.style.display = "none";
+
     const fallback = document.createElement("div");
     fallback.className = "missing-art";
     fallback.textContent = "ARTWORK COMING SOON";
-    img.replaceWith(fallback);
+
+    artWrap.appendChild(fallback);
   };
+
+  img.src = character.image;
+
   profileOverlay.classList.add("is-open");
   profileOverlay.setAttribute("aria-hidden", "false");
   $("#profileClose").focus();
