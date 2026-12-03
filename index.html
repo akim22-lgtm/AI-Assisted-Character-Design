@@ -15,9 +15,8 @@
 <body>
   <a class="skip-link" href="#collection">Skip to collection</a>
 
-  <!-- INTRO: add images/intro-loop.mp4 and images/intro-poster.jpg when ready -->
   <section class="intro" id="intro" aria-label="The Arcane Archive introduction">
-    <video class="intro-video" id="introVideo" autoplay muted loop playsinline poster="images/intro-poster.jpg">
+    <video class="intro-video" id="introVideo" autoplay muted loop playsinline poster="images/intro-poster.png">
       <source src="images/intro-loop.mp4" type="video/mp4">
     </video>
     <div class="intro-shade"></div>
@@ -27,9 +26,7 @@
       <div class="intro-ornament" aria-hidden="true">✧</div>
       <h1>The Arcane<br><span>Archive</span></h1>
       <p class="intro-subtitle">An Interactive Fantasy Character Collection</p>
-      <button class="enter-button" id="enterButton" type="button">
-        <span>Enter the archive</span><span aria-hidden="true"> ↗</span>
-      </button>
+      <button class="enter-button" id="enterButton" type="button">Enter the archive <span aria-hidden="true">↗</span></button>
       <button class="skip-intro" id="skipIntro" type="button">Skip introduction</button>
     </div>
     <p class="intro-footer">TURN THE CARD. DISCOVER THE STORY.</p>
@@ -38,8 +35,7 @@
   <div class="site-shell" id="siteShell" aria-hidden="true">
     <header class="topbar">
       <a class="brand" href="#collection" aria-label="The Arcane Archive home">
-        <span class="brand-mark">✧</span>
-        <span>THE ARCANE ARCHIVE</span>
+        <span class="brand-mark">✧</span><span>THE ARCANE ARCHIVE</span>
       </a>
       <nav class="main-nav" aria-label="Main navigation">
         <a href="#collection">The Collection</a>
@@ -47,7 +43,7 @@
         <a href="#process">Behind the Cards</a>
         <a href="#reflection">Reflection</a>
       </nav>
-      <button class="sound-note" type="button" aria-label="Decorative archive mark" tabindex="-1">✦</button>
+      <span class="sound-note" aria-hidden="true">✦</span>
     </header>
 
     <main>
@@ -56,10 +52,7 @@
         <h2>Choose a card.<br><em>Reveal the unknown.</em></h2>
         <p class="hero-copy">Five original fantasy characters, explored through AI-assisted design and human creative direction.</p>
         <div class="hero-instruction"><span class="instruction-symbol">✧</span> Select a card to turn it over</div>
-
-        <div class="card-grid" id="cardGrid" aria-label="Character card collection">
-          <!-- Cards are populated by script.js. Replace image paths there when your final artwork is ready. -->
-        </div>
+        <div class="card-grid" id="cardGrid" aria-label="Character card collection"></div>
         <p class="collection-note">A DIGITAL CHARACTER CARD COLLECTION · DESN 374</p>
       </section>
 
@@ -90,65 +83,74 @@
           <p class="section-lead">The archive also documents the design investigation: experiments, comparisons, choices, and revisions.</p>
         </div>
         <div class="process-grid">
-          <article class="process-card">
-            <span class="process-number">I</span>
-            <h3>Character concepts</h3>
-            <p>Original character ideas were developed around recognizable silhouettes, appearances, expressions, and individual identities.</p>
-          </article>
-          <article class="process-card">
-            <span class="process-number">II</span>
-            <h3>Prompt experiments</h3>
-            <p>Prompts and visual references were tested to explore how AI interpreted character details and illustration direction.</p>
-          </article>
-          <article class="process-card">
-            <span class="process-number">III</span>
-            <h3>Style exploration</h3>
-            <p>Three visual directions were explored: Genshin-inspired special artwork, Korean fantasy manhwa, and Chinese fantasy donghua.</p>
-          </article>
-          <article class="process-card">
-            <span class="process-number">IV</span>
-            <h3>Human decisions</h3>
-            <p>Generated results were reviewed, selected, rejected, and refined to preserve character identity and create a coherent collection.</p>
-          </article>
+          <article class="process-card"><span class="process-number">I</span><h3>Character concepts</h3><p>Original character ideas were developed around recognizable silhouettes, appearances, expressions, and individual identities.</p></article>
+          <article class="process-card"><span class="process-number">II</span><h3>Prompt experiments</h3><p>Prompts and visual references were tested to explore how AI interpreted character details and illustration direction.</p></article>
+          <article class="process-card"><span class="process-number">III</span><h3>Style exploration</h3><p>Three visual directions were explored: Genshin-inspired special artwork, Korean fantasy manhwa, and Chinese fantasy donghua.</p></article>
+          <article class="process-card"><span class="process-number">IV</span><h3>Human decisions</h3><p>Generated results were reviewed, selected, rejected, and refined to preserve character identity and create a coherent collection.</p></article>
         </div>
-        <div class="evidence-note">
-          <span class="evidence-star">✧</span>
-          <p><strong>Research and process evidence</strong><br>Detailed prompts, source links, generated comparisons, unsuccessful attempts, and revision examples will be presented in the supporting Milanote board and selected here as project evidence.</p>
-        </div>
+        <div class="evidence-note"><span class="evidence-star">✧</span><p><strong>Research and process evidence</strong><br>Detailed prompts, source links, generated comparisons, unsuccessful attempts, and revision examples will be presented in the supporting Milanote board and selected here as project evidence.</p></div>
       </section>
 
       <section class="content-section reflection-section" id="reflection">
-        <div class="section-heading">
-          <p class="eyebrow">03 / LOOKING BACK</p>
-          <h2>What the process <em>revealed.</em></h2>
-        </div>
+        <div class="section-heading"><p class="eyebrow">03 / LOOKING BACK</p><h2>What the process <em>revealed.</em></h2></div>
         <div class="reflection-panel">
           <p class="reflection-placeholder">This reflection will describe what changed from the beginning of the project to the final collection: what I learned about prompting, visual consistency, AI limitations, and my own role as the designer.</p>
           <p class="edit-reminder">Replace this paragraph with your final personal reflection before submission.</p>
         </div>
       </section>
+
+      <section class="archive-game" id="reading-room" aria-labelledby="readingRoomTitle">
+        <div class="game-scene">
+          <div class="scene-glow"></div>
+          <div class="fortune-teller-art" aria-hidden="true">
+            <div class="fortune-halo"></div>
+            <div class="fortune-hair"></div>
+            <div class="fortune-head"><span class="fortune-eye eye-left"></span><span class="fortune-eye eye-right"></span></div>
+            <div class="fortune-neck"></div>
+            <div class="fortune-robe"></div>
+            <div class="fortune-robe-gold"></div>
+          </div>
+          <div class="table-art"><div class="table-rim"></div><div class="table-top"><div class="table-symbol">✧</div><div class="table-deck"><span></span><span></span><span></span></div></div></div>
+          <div class="scene-copy">
+            <p class="eyebrow">BEYOND THE ARCHIVE</p>
+            <h2 id="readingRoomTitle">The cards are <em>waiting.</em></h2>
+            <p>A quiet room, a waiting deck, and a story yet to be revealed.</p>
+            <button class="enter-reading" id="enterReading" type="button">Approach the table <span aria-hidden="true">✧</span></button>
+          </div>
+        </div>
+        <div class="game-panel" id="gamePanel" hidden>
+          <div class="game-panel-heading">
+            <p class="eyebrow">A PRIVATE READING</p>
+            <h2>What will you <em>discover?</em></h2>
+            <p>The fortune teller invites you to choose how the cards will speak.</p>
+          </div>
+          <div class="game-mode-grid" id="gameModeGrid">
+            <button class="mode-card" id="memoryMode" type="button"><span class="mode-ornament">✧</span><strong>Memory of the Archive</strong><small>Find the five hidden pairs.</small></button>
+            <button class="mode-card" id="readingMode" type="button"><span class="mode-ornament">☾</span><strong>Three Cards Reading</strong><small>Choose three cards and reveal a reading.</small></button>
+          </div>
+          <div class="game-area" id="gameArea" aria-live="polite"></div>
+          <button class="quiet-button" id="backToModes" type="button" hidden>← Return to the choices</button>
+        </div>
+      </section>
     </main>
 
     <footer class="site-footer">
-      <span class="footer-star">✧</span>
-      <p>THE ARCANE ARCHIVE</p>
+      <span class="footer-star">✧</span><p>THE ARCANE ARCHIVE</p>
       <small>AI-ASSISTED CHARACTER CARD DESIGN · DESN 374 · FALL 2026</small>
     </footer>
   </div>
 
-  <!-- Character details modal -->
   <div class="profile-overlay" id="profileOverlay" aria-hidden="true">
     <div class="profile-dialog" role="dialog" aria-modal="true" aria-labelledby="profileName">
       <button class="profile-close" id="profileClose" type="button" aria-label="Close character profile">×</button>
-      <div class="profile-art-wrap">
-        <img id="profileImage" src="" alt="">
-      </div>
+      <div class="profile-art-wrap"><img id="profileImage" src="" alt=""></div>
       <div class="profile-copy">
         <p class="eyebrow" id="profileRole">ARCHIVE ENTRY</p>
         <h2 id="profileName">Character name</h2>
         <div class="profile-divider">✧</div>
-        <p id="profileDescription">Character description will appear here.</p>
-        <p class="profile-hint">Character story and additional details can be added here.</p>
+        <p id="profileDescription"></p>
+        <h3 class="story-heading">A fragment of their story</h3>
+        <p class="profile-story" id="profileStory"></p>
         <button class="text-button" id="profileBack" type="button">← Return to the collection</button>
       </div>
     </div>
