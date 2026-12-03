@@ -101,7 +101,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--gold-bright);outlin
 .scene-copy{position:relative;z-index:4;text-align:center;max-width:560px;padding:2rem;margin-top:-150px}
 .scene-copy h2,.game-panel-heading h2{margin:.8rem 0;color:#f0e5ce;font:500 clamp(2.2rem,4.5vw,3.8rem)/1.1 var(--display)}
 .scene-copy p:not(.eyebrow){color:var(--muted);font-size:1.15rem}
-.fortune-teller-art{position:absolute;z-index:1;top:45px;left:50%;width:280px;height:350px;transform:translateX(-50%);filter:drop-shadow(0 0 35px rgba(194,151,78,.15))}
+
 .fortune-halo{position:absolute;width:245px;height:245px;left:18px;top:0;border:1px solid rgba(197,166,106,.25);border-radius:50%;box-shadow:0 0 55px rgba(197,166,106,.1)}
 .fortune-hair{position:absolute;z-index:1;left:64px;top:30px;width:150px;height:190px;border-radius:48% 48% 42% 42%;background:linear-gradient(90deg,#050605,#17130d 48%,#030404);box-shadow:0 0 18px #000}
 .fortune-head{position:absolute;z-index:2;left:96px;top:55px;width:85px;height:112px;border-radius:45% 45% 48% 48%;background:linear-gradient(110deg,#b78d6c,#e0b99a 55%,#99745c);box-shadow:inset -8px 0 12px rgba(40,20,12,.25)}
@@ -135,23 +135,17 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--gold-bright);outlin
 .reading-result h3{color:var(--gold-bright);font:1rem var(--display)}
 .reading-result p{color:var(--muted)}
 .game-action{border:1px solid var(--gold);background:rgba(197,166,106,.1);padding:.7rem 1.2rem;color:var(--gold-bright);font:.65rem var(--display);letter-spacing:.1em;cursor:pointer}
-.fortune-teller-gif {
-  position: absolute;
-  inset: 0;
-  z-index: 1;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center;
-}
+
 .game-scene {
   position: relative;
   width: 100%;
+  height: 100vh;
   min-height: 650px;
   overflow: hidden;
   display: flex;
-  align-items: center;
+  align-items: flex-end;
   justify-content: center;
+  background: #080a09;
 }
 
 .fortune-teller-gif {
@@ -164,25 +158,30 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--gold-bright);outlin
   object-position: center;
 }
 
+.scene-glow {
+  display: none;
+}
+
 .scene-overlay {
   position: absolute;
   inset: 0;
   z-index: 1;
   background: linear-gradient(
     to bottom,
-    rgba(5, 8, 6, .05),
-    rgba(5, 8, 6, .25) 45%,
-    rgba(5, 8, 6, .8)
+    transparent 40%,
+    rgba(5, 8, 6, .25) 65%,
+    rgba(5, 8, 6, .8) 100%
   );
+  pointer-events: none;
 }
 
 .scene-copy {
   position: relative;
   z-index: 2;
-  text-align: center;
   width: min(700px, 90%);
-  padding: 40px 20px;
-  margin-top: 250px;
+  padding: 2rem;
+  margin: 0 auto 5rem;
+  text-align: center;
 }
 @keyframes rise-in{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
 @media(max-width:850px){
@@ -200,6 +199,13 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--gold-bright);outlin
  .profile-art-wrap{width:min(190px,65%);margin:0 auto}.profile-copy{text-align:center}
  .reflection-panel{padding:1.5rem}.game-mode-grid{grid-template-columns:minmax(0,280px)}
  .memory-grid{grid-template-columns:repeat(5,minmax(0,1fr));gap:.35rem}.reading-select-grid{grid-template-columns:repeat(3,minmax(0,90px))}
- .game-scene{min-height:590px}.fortune-teller-art{transform:translateX(-50%) scale(.82);transform-origin:top center}
+ .game-scene {
+  height: 100svh;
+  min-height: 590px;
+}
+
+.scene-copy {
+  margin-bottom: 3rem;
+}.fortune-teller-art{transform:translateX(-50%) scale(.82);transform-origin:top center}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
