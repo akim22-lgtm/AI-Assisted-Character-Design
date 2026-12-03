@@ -88,7 +88,22 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--gold-bright);outlin
   background:transparent;
 }
 .missing-art{width:100%;height:100%;display:grid;place-items:center;padding:1rem;color:var(--gold);font:.7rem var(--display);letter-spacing:.1em;background:radial-gradient(ellipse,#29301f,#10140f 70%)}
-.card-button:hover .card-ratio,.card-button:focus-visible .card-ratio{filter:drop-shadow(0 0 13px rgba(197,166,106,.45))}
+.card-button {
+  background:transparent;
+  box-shadow:none;
+  -webkit-tap-highlight-color:transparent;
+}
+
+.card-button:hover,
+.card-button:focus-visible {
+  background:transparent;
+  box-shadow:none;
+}
+
+.card-button:hover .card-ratio,
+.card-button:focus-visible .card-ratio {
+  filter:drop-shadow(0 0 9px rgba(227,202,141,.35));
+}
 .card-name{margin:1rem 0 .1rem;color:var(--gold-bright);font:.72rem var(--display);letter-spacing:.08em}
 .card-index{color:#82765e;font:.58rem var(--display);letter-spacing:.2em}
 .card-action{display:block;margin-top:.5rem;color:#a9a08e;font-size:.85rem}
@@ -122,7 +137,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--gold-bright);outlin
 .site-footer small{color:#82765e;font:.55rem var(--display);letter-spacing:.16em}
 .profile-overlay{position:fixed;inset:0;z-index:60;display:none;place-items:center;padding:1.5rem;background:rgba(0,0,0,.86);backdrop-filter:blur(9px)}
 .profile-overlay.is-open{display:grid}
-.profile-dialog{position:relative;width:min(850px,100%);max-height:90vh;overflow:auto;display:grid;grid-template-columns:minmax(240px,.9fr) 1.1fr;padding:2.5rem;border:1px solid var(--gold-dim);background:#111610;box-shadow:0 25px 90px #000}
+.profile-dialog{position:relative;width:min(850px,100%);max-height:90vh;overflow:auto;display:grid;grid-template-columns:minmax(190px,.8fr) 1.2fr;border:1px solid var(--gold-dim);background:#111610;box-shadow:0 25px 90px #000}
 .profile-close{position:absolute;top:.6rem;right:.9rem;z-index:2;border:0;background:none;color:var(--gold);font-size:2rem;cursor:pointer}
 .profile-art-wrap{align-self:start;border:1px solid var(--gold-dim);padding:.4rem;background:#080a08}
 .profile-art-wrap img{display:block;width:100%;aspect-ratio:3/5;object-fit:contain}
@@ -155,7 +170,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--gold-bright);outlin
 .mode-card:hover{border-color:var(--gold);background:rgba(197,166,106,.12);transform:translateY(-3px)}
 .mode-ornament{color:var(--gold-bright);font-size:1.8rem}.mode-card strong{color:var(--gold-bright);font:.75rem var(--display);letter-spacing:.08em}
 .mode-card small{color:var(--muted);font-size:.95rem}
-.game-area{max-width:900px;margin:2.5rem auto 0}
+.game-area{max-width:1100px;margin:2.5rem auto 0}
 .game-status{color:var(--gold);font:.7rem var(--display);letter-spacing:.12em}
 .memory-grid {
   display:grid;
