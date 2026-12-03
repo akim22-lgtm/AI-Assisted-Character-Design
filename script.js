@@ -112,35 +112,47 @@ cardGrid.addEventListener("click", event => {
 
   const cardButton = event.target.closest(".card-button");
 
-  if (cardButton) {
-    const index = Number(cardButton.dataset.card);
-    const character = characters[index];
+  if (!cardButton) return;
 
-    // Отменяем предыдущий таймер этой карточки.
-    if (cardFlipTimers.has(cardButton)) {
-      clearTimeout(cardFlipTimers.get(cardButton));
+  const index = Number(cardButton.dataset.card);
+  const character = characters[index];
+
+  if (!character || cardButton.dataset.animating === "true") return;
+
+  if (cardFlipTimers.has(cardButton)) {
+    clearTimeout(cardFlipTimers.get(cardButton));
+    cardFlipTimers.delete(cardButton);
+  }
+
+  const flipped = !cardButton.classList.contains("is-flipped");
+
+  cardButton.classList.toggle("is-flipped", flipped);
+  cardButton.setAttribute("aria-pressed", String(flipped));
+  cardButton.setAttribute(
+    "aria-label",
+    `${flipped ? "Turn back" : "Turn over"} ${character.name}`
+  );
+
+  cardButton.dataset.animating = "true";
+
+  setTimeout(() => {
+    cardButton.dataset.animating = "false";
+  }, 850);
+
+  if (flipped) {
+    const timer = setTimeout(() => {
+      cardButton.classList.remove("is-flipped");
+      cardButton.setAttribute("aria-pressed", "false");
+      cardButton.setAttribute("aria-label", `Turn over ${character.name}`);
       cardFlipTimers.delete(cardButton);
-    }
 
-    const flipped = cardButton.classList.toggle("is-flipped");
+      cardButton.dataset.animating = "true";
+      setTimeout(() => {
+        cardButton.dataset.animating = "false";
+      }, 850);
+    }, CARD_AUTO_FLIP_DELAY);
 
-    cardButton.setAttribute("aria-pressed", String(flipped));
-    cardButton.setAttribute(
-      "aria-label",
-      `${flipped ? "Turn back" : "Turn over"} ${character.name}`
-    );
-
-    // Если карточка открыта, закрываем её автоматически через 30 секунд.
-    if (flipped) {
-      const timer = setTimeout(() => {
-        cardButton.classList.remove("is-flipped");
-        cardButton.setAttribute("aria-pressed", "false");
-        cardButton.setAttribute("aria-label", `Turn over ${character.name}`);
-        cardFlipTimers.delete(cardButton);
-      }, CARD_AUTO_FLIP_DELAY);
-
-      cardFlipTimers.set(cardButton, timer);
-    }
+    cardFlipTimers.set(cardButton, timer);
   }
 });
 
