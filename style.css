@@ -110,13 +110,6 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--gold-bright);outlin
 .fortune-neck{position:absolute;z-index:1;left:124px;top:150px;width:30px;height:50px;background:#b88d6d}
 .fortune-robe{position:absolute;z-index:3;left:20px;top:170px;width:240px;height:190px;border-radius:48% 48% 0 0;background:linear-gradient(90deg,#07130f,#123326 45%,#07130f);clip-path:polygon(28% 0,72% 0,100% 100%,0 100%)}
 .fortune-robe-gold{position:absolute;z-index:4;left:116px;top:175px;width:48px;height:175px;border-left:2px solid #b99450;border-right:2px solid #b99450;transform:skew(-5deg);opacity:.8}
-.table-art{position:absolute;z-index:2;bottom:-105px;left:50%;width:min(900px,95vw);height:270px;transform:translateX(-50%)}
-.table-rim{position:absolute;inset:0;border-radius:50%;background:linear-gradient(180deg,#8a6334,#392819 25%,#130f0a 100%);box-shadow:0 -8px 35px rgba(209,164,87,.18)}
-.table-top{position:absolute;inset:9px 12px 25px;border-radius:50%;background:radial-gradient(ellipse,#4a3922,#241b12 68%,#100d09);border:1px solid rgba(222,185,112,.55)}
-.table-symbol{position:absolute;top:28px;left:50%;transform:translateX(-50%);color:rgba(222,185,112,.4);font-size:2rem}
-.table-deck{position:absolute;top:75px;left:50%;transform:translateX(-50%);width:40px;height:65px}
-.table-deck span{position:absolute;inset:0;border:1px solid #b18a4b;border-radius:3px;background:repeating-linear-gradient(45deg,#14251a 0 4px,#1d3223 4px 6px);box-shadow:0 3px 7px #080605}
-.table-deck span:nth-child(2){transform:translate(5px,-3px)}.table-deck span:nth-child(3){transform:translate(10px,-6px)}
 .game-panel{padding:4rem 1.5rem 5rem;background:radial-gradient(ellipse at top,rgba(92,82,45,.16),transparent 55%),#0b0f0c;text-align:center}
 .game-panel[hidden]{display:none}
 .game-panel-heading{max-width:650px;margin:0 auto 2rem}.game-panel-heading h2{font-size:clamp(2rem,4vw,3.2rem)}
@@ -150,6 +143,46 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--gold-bright);outlin
   height: 100%;
   object-fit: cover;
   object-position: center;
+}
+.game-scene {
+  position: relative;
+  width: 100%;
+  min-height: 650px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.fortune-teller-gif {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.scene-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(
+    to bottom,
+    rgba(5, 8, 6, .05),
+    rgba(5, 8, 6, .25) 45%,
+    rgba(5, 8, 6, .8)
+  );
+}
+
+.scene-copy {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  width: min(700px, 90%);
+  padding: 40px 20px;
+  margin-top: 250px;
 }
 @keyframes rise-in{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
 @media(max-width:850px){
