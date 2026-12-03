@@ -72,11 +72,10 @@ function openProfile(index) {
   const img = $("#profileImage");
   const artWrap = img.parentElement;
 
-  // Убираем старую заглушку, если она появилась раньше.
+
   const oldFallback = artWrap.querySelector(".missing-art");
   if (oldFallback) oldFallback.remove();
 
-  // Возвращаем изображение, если оно было скрыто из-за ошибки.
   img.style.display = "block";
   img.alt = character.alt;
 
