@@ -129,7 +129,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--gold-bright);outlin
 .game-area{max-width:900px;margin:2.5rem auto 0}
 .game-status{color:var(--gold);font:.7rem var(--display);letter-spacing:.12em}
 .memory-grid{display:grid;grid-template-columns:repeat(5,minmax(0,100px));justify-content:center;gap:.8rem;margin:1.5rem auto}
-.memory-card{aspect-ratio:3/5;border:1px solid var(--gold-dim);border-radius:4px;background:linear-gradient(145deg,#1d3023,#0b120d);color:var(--gold-bright);font:1.5rem var(--display);cursor:pointer;overflow:hidden}
+.memory-card{aspect-ratio:3/5;border:1px solid var(--gold-dim);border-radius:4px;background: #101710 url("images/card-back-dark.png") center/100% 100% no-repeat;;color:var(--gold-bright);font:1.5rem var(--display);cursor:pointer;overflow:hidden}
 .memory-card img{width:100%;height:100%;object-fit:cover;display:block}
 .memory-card.is-open,.memory-card.is-matched{background:#182018;border-color:var(--gold)}
 .memory-card:disabled{cursor:default}
