@@ -35,6 +35,8 @@ const $ = (selector, root = document) => root.querySelector(selector);
 const cardGrid = $("#cardGrid");
 const profileOverlay = $("#profileOverlay");
 let lastFocusedElement = null;
+const cardFlipTimers = new Map();
+const CARD_AUTO_FLIP_DELAY = 30000;
 
 function imageOrFallback(src, alt, className = "") {
   return `<img class="${className}" src="${src}" alt="${alt}" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'missing-art',textContent:'ARTWORK COMING SOON'}))">`;
@@ -100,19 +102,49 @@ function closeProfile() {
   if (lastFocusedElement) lastFocusedElement.focus();
 }
 
+
 cardGrid.addEventListener("click", event => {
   const profileButton = event.target.closest("[data-profile]");
+
   if (profileButton) {
     openProfile(Number(profileButton.dataset.profile));
     return;
   }
+
   const cardButton = event.target.closest(".card-button");
+
   if (cardButton) {
+    const index = Number(cardButton.dataset.card);
+    const character = characters[index];
+
+    // Отменяем предыдущий таймер этой карточки.
+    if (cardFlipTimers.has(cardButton)) {
+      clearTimeout(cardFlipTimers.get(cardButton));
+      cardFlipTimers.delete(cardButton);
+    }
+
     const flipped = cardButton.classList.toggle("is-flipped");
+
     cardButton.setAttribute("aria-pressed", String(flipped));
-    cardButton.setAttribute("aria-label", `${flipped ? "Turn back" : "Turn over"} ${characters[Number(cardButton.dataset.card)].name}`);
+    cardButton.setAttribute(
+      "aria-label",
+      `${flipped ? "Turn back" : "Turn over"} ${character.name}`
+    );
+
+    // Если карточка открыта, закрываем её автоматически через 30 секунд.
+    if (flipped) {
+      const timer = setTimeout(() => {
+        cardButton.classList.remove("is-flipped");
+        cardButton.setAttribute("aria-pressed", "false");
+        cardButton.setAttribute("aria-label", `Turn over ${character.name}`);
+        cardFlipTimers.delete(cardButton);
+      }, CARD_AUTO_FLIP_DELAY);
+
+      cardFlipTimers.set(cardButton, timer);
+    }
   }
 });
+
 
 $("#profileClose").addEventListener("click", closeProfile);
 $("#profileBack").addEventListener("click", closeProfile);
