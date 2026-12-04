@@ -178,6 +178,17 @@ function enterArchive() {
 $("#enterButton").addEventListener("click", enterArchive);
 $("#skipIntro").addEventListener("click", enterArchive);
 
+const introVideo = $("#introVideo");
+
+if (introVideo) {
+  introVideo.muted = false;
+
+  introVideo.play().catch(() => {
+    introVideo.muted = true;
+    introVideo.play().catch(() => {});
+  });
+}
+
 
 // Interactive reading room: the modes are revealed only after the visitor approaches the table.
 const gamePanel = $("#gamePanel");
