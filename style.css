@@ -26,11 +26,6 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--gold-bright);outlin
   transition: opacity .6s ease;
 }
 
-.intro.is-playing .intro-content,
-.intro.is-playing .intro-footer {
-  opacity: 0;
-  pointer-events: none;
-}
 .eyebrow{color:var(--gold);font: .68rem var(--display);letter-spacing:.25em;text-transform:uppercase}
 .intro-content .eyebrow{margin:0 0 1.1rem}
 .intro-ornament{color:var(--gold-bright);font-size:2rem;text-shadow:0 0 25px rgba(227,202,141,.5)}
@@ -144,6 +139,25 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--gold-bright);outlin
 .inquiry-layout{display:grid;grid-template-columns:.7fr 1.5fr;gap:3rem;align-items:center;max-width:900px;margin:0 auto}
 .ornament-panel{min-height:280px;display:flex;flex-direction:column;justify-content:center;align-items:center;border:1px solid var(--line);outline:1px solid rgba(197,166,106,.12);outline-offset:-9px;background:radial-gradient(ellipse,rgba(151,119,62,.13),transparent 68%),#10150f;color:var(--gold)}
 .ornament-panel span{font-size:5rem}.ornament-panel small{font:.6rem var(--display);letter-spacing:.2em}
+.inquiry-image {
+  min-height: 380px;
+  padding: 1rem;
+  gap: 1rem;
+  overflow: hidden;
+}
+
+.inquiry-image img {
+  display: block;
+  width: 100%;
+  height: 320px;
+  object-fit: contain;
+}
+
+.inquiry-image small {
+  color: var(--gold);
+  font: .6rem var(--display);
+  letter-spacing: .2em;
+}
 .inquiry-text h3,.process-card h3{color:var(--gold-bright);font:1rem var(--display);letter-spacing:.08em}
 .inquiry-text p{color:var(--muted)}.inquiry-text .research-question{color:var(--parchment);font:italic 1.55rem/1.35 var(--serif)}
 .inquiry-facts{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem;padding-top:1.3rem;border-top:1px solid var(--line)}
