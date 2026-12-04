@@ -175,31 +175,9 @@ function enterArchive() {
   if (video) video.pause();
 }
 
-$("#enterButton").addEventListener("click", () => {
-  const video = $("#introVideo");
-
-  if (!video) {
-    enterArchive();
-    return;
-  }
-
-  $("#intro").classList.add("is-playing");
-  $("#enterButton").disabled = true;
-
-  video.pause();
-  video.currentTime = 0;
-  video.muted = false;
-  video.loop = false;
-
-  video.addEventListener("ended", enterArchive, { once: true });
-
-  video.play().catch(() => {
-    video.muted = true;
-    enterArchive();
-  });
-});
-
+$("#enterButton").addEventListener("click", enterArchive);
 $("#skipIntro").addEventListener("click", enterArchive);
+
 
 // Interactive reading room: the modes are revealed only after the visitor approaches the table.
 const gamePanel = $("#gamePanel");
