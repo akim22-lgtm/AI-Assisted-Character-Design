@@ -170,10 +170,35 @@ function enterArchive() {
   $("#intro").classList.add("is-leaving");
   $("#siteShell").classList.add("is-visible");
   $("#siteShell").setAttribute("aria-hidden", "false");
+
   const video = $("#introVideo");
   if (video) video.pause();
 }
-$("#enterButton").addEventListener("click", enterArchive);
+
+$("#enterButton").addEventListener("click", () => {
+  const video = $("#introVideo");
+
+  if (!video) {
+    enterArchive();
+    return;
+  }
+
+  $("#intro").classList.add("is-playing");
+  $("#enterButton").disabled = true;
+
+  video.pause();
+  video.currentTime = 0;
+  video.muted = false;
+  video.loop = false;
+
+  video.addEventListener("ended", enterArchive, { once: true });
+
+  video.play().catch(() => {
+    video.muted = true;
+    enterArchive();
+  });
+});
+
 $("#skipIntro").addEventListener("click", enterArchive);
 
 // Interactive reading room: the modes are revealed only after the visitor approaches the table.
