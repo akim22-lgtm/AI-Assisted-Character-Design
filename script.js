@@ -18,17 +18,17 @@ const characters = [
     story: "The Wanderer travels through abandoned places, collecting fragments of stories left behind by their former inhabitants. Their empty gaze hides a missing memory of their own. They continue searching, unsure whether the memory belongs to someone they once knew—or to themselves."
   },
   {
-    name: "Moonlit Koi Keeper", role: "ARCHIVE ENTRY · 04",
-    image: "images/moonlit-koi-keeper.png", alt: "Moonlit Koi Keeper character artwork",
-    description: "Character details will be added when the final artwork is ready.",
-    story: "The story of this character will be added after the final artwork is selected."
-  },
-  {
-    name: "Puffcap Alchemist", role: "ARCHIVE ENTRY · 05",
-    image: "images/puffcap-alchemist.png", alt: "Puffcap Alchemist character artwork",
-    description: "Character details will be added when the final artwork is ready.",
-    story: "The story of this character will be added after the final artwork is selected."
-  }
+  name: "Moonlit Koi Keeper", role: "ARCHIVE ENTRY · 04",
+  image: "images/moonlit-koi-keeper.png", alt: "Moonlit Koi Keeper character artwork",
+  description: "A mysterious guardian connected to moonlit waters and the quiet magic of koi fish.",
+  story: "Beneath the silver light of the moon, a quiet keeper watches over a hidden pond where koi carry forgotten wishes. It is said that each fish holds a fragment of a memory, drifting through the water until someone is ready to remember. The keeper protects these delicate memories, guiding lost wishes toward the people who need them most."
+},
+{
+  name: "Puffcap Alchemist", role: "ARCHIVE ENTRY · 05",
+  image: "images/puffcap-alchemist.png", alt: "Puffcap Alchemist character artwork",
+  description: "A curious alchemist who studies enchanted mushrooms and the secrets hidden within the forest.",
+  story: "Deep in an ancient forest, a curious alchemist discovered that ordinary mushrooms could hold extraordinary magic. After years of experimenting with mysterious spores and forgotten recipes, they created potions capable of revealing hidden paths and awakening sleeping plants. Their little workshop is filled with bubbling bottles, glowing mushrooms, and secrets waiting to be discovered."
+}
 ];
 
 const $ = (selector, root = document) => root.querySelector(selector);
