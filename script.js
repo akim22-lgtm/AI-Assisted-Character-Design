@@ -321,3 +321,61 @@ function startThreeCardReading() {
 
 renderCharacters();
 
+// Process image preview modal
+const imageModal = $("#imageModal");
+const imageModalContent = $("#imageModalContent");
+const imageModalClose = $("#imageModalClose");
+
+let imageModalLastFocus = null;
+let previousBodyOverflow = "";
+
+document.querySelectorAll(".process-link").forEach(link => {
+  link.addEventListener("click", event => {
+    event.preventDefault();
+
+    const imagePath = link.dataset.image;
+    if (!imagePath) return;
+
+    imageModalLastFocus = link;
+    previousBodyOverflow = document.body.style.overflow;
+
+    imageModalContent.src = imagePath;
+    imageModalContent.alt = link.textContent.replace("→", "").trim();
+
+    imageModal.classList.add("is-open");
+    imageModal.setAttribute("aria-hidden", "false");
+
+    document.body.style.overflow = "hidden";
+    imageModalClose.focus();
+  });
+});
+
+function closeImageModal() {
+  if (!imageModal.classList.contains("is-open")) return;
+
+  imageModal.classList.remove("is-open");
+  imageModal.setAttribute("aria-hidden", "true");
+  imageModalContent.src = "";
+
+  document.body.style.overflow = previousBodyOverflow;
+
+  if (imageModalLastFocus) {
+    imageModalLastFocus.focus();
+  }
+}
+
+imageModalClose.addEventListener("click", closeImageModal);
+
+imageModal.addEventListener("click", event => {
+  if (event.target === imageModal) {
+    closeImageModal();
+  }
+});
+
+document.addEventListener("keydown", event => {
+  if (event.key === "Escape" && imageModal.classList.contains("is-open")) {
+    closeImageModal();
+  }
+});
+
+
